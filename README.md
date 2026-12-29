@@ -54,7 +54,8 @@ There is no build step or package installation. The page can be previewed locall
 
 Open `index.html` in a browser. GitHub Pages can continue to serve the repository root from the `main` branch. Weather values are retrieved when available; the map, alert scenarios, report examples, response tracker, shelters, offline mode and SOS are demonstrations.
 
-lol
 6. Disclaimer
 
 This project is an independent concept demonstration and is not affiliated with or endorsed by the Government of India, IMD, NDMA, NDRF or ISRO. Scenario alerts, flood figures, reports, deployments, shelter details and chart values are fictional. Open-Meteo model conditions are not official forecasts or warnings. Do not rely on this site for emergency decisions.
+
+lol
