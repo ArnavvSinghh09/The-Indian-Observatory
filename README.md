@@ -2,42 +2,42 @@ The Indian Observatory: A Unified Disaster Intelligence Platform (Proof of Conce
 
 1. Introduction
 
-"The Indian Observatory" is a dynamic web-based Proof of Concept (PoC) demonstrating a unified platform for disaster warning and emergency management across India. This project showcases how disparate data sources—from meteorological forecasts to ground-level reports—can be integrated into a single, intuitive interface to provide real-time situational awareness and facilitate rapid response during emergencies.
+"The Indian Observatory" is a web-based proof of concept for a unified disaster-intelligence view across India. Its original idea is to bring weather, Earth-observation, public-source and ground-level information into one place for people to explore. This is an independent project, not an operational warning or emergency service.
 
 2. Vision
 
-The core vision behind The Indian Observatory is to consolidate critical information from various national agencies (such as IMD, NDMA, NDRF, and ISRO) into a singular, actionable signal. This aims to empower citizens and response teams with timely, accurate, and easily understandable information, thereby minimizing loss of life and property during natural calamities and other crises. The platform is designed to be accessible, comprehensive, and responsive to the diverse linguistic needs of the Indian populace.
+The core idea remains to explore how information from agencies such as IMD, NDMA, NDRF and ISRO could be brought together in a clear, accessible interface. The site illustrates that idea through sample scenarios and small interface experiments; it does not consolidate official feeds or provide operational guidance.
 
 3. Key Features
 
 This Proof of Concept highlights several critical functionalities:
 
-3.1. Unified Live Alert Feed
+3.1. Unified Alert-Feed Prototype
 
-An aggregated, chronological feed combines real-time weather advisories from the Open-Meteo API with curated disaster scenarios (e.g., Majuli floods, Odisha cyclones). This demonstrates the system's ability to present both ongoing environmental conditions and high-severity emergency events in a single stream, categorized by severity (Severe, Warning, Watch).
+The alert feed contains fictional disaster scenarios, filterable by sample severity. Current Open-Meteo model conditions appear separately and are not converted into alerts or advisories.
 
 3.2. Dynamic Regional Signal Grid
 
-The interactive map visually represents the severity of alerts across different regions of India. Map nodes dynamically change color (Severe, Warning, Watch, Normal) based on live weather data and pre-defined disaster zones, offering an at-a-glance overview of the national disaster landscape.
+The regional signal grid uses illustrative scenario levels over a geographic India boundary from Natural Earth 1:50m cultural-vectors data. It is not a geographic coverage map, a live situation map or an official alert layer. Boundary rendering follows the source dataset and may vary in regions with differing international interpretations.
 
-3.3. Real-Time Weather Integration
+3.3. Open-Meteo Weather Context
 
-Leveraging the Open-Meteo API, the platform fetches live temperature, wind speed, and precipitation data for 15 major Indian cities. This real-time data directly influences the alert feed and map, providing a realistic and up-to-date context for the demonstration.
-
-
+When the external API is reachable, the page fetches current model conditions for 15 Indian cities from Open-Meteo. These values are shown as weather context only; they do not influence the scenario feed or map.
 
 
-3.4. Dedicated APK Download Section
 
-An integrated section provides information and a direct download link for the companion Android application (APK). This highlights the mobile extension of the platform, emphasizing features like live alerts, offline maps, and an SOS button for field-level utility.
+
+3.4. Companion App
+
+The companion-app section includes a downloadable Android build at `downloads/Indian-Observatory.apk`. The distributed filename is `Indian-Observatory.apk`; the build is identified in the APK filename and page as version 1.0.6.
 
 3.5. SOS Emergency Button (Demo)
 
-A simulated SOS button demonstrates a critical emergency response mechanism. In a real-world scenario, this feature would instantly share the user's location with response units and emergency contacts, while also displaying routes to the nearest shelters.
+The SOS button is a visual interaction only. It does not share location, contact responders or provide emergency assistance. In an emergency in India, call 112.
 
 4. Technical Overview
 
-This PoC is intentionally built as a single, self-contained HTML file (the-indian-observatory-demo.html) for maximum portability and ease of demonstration. It utilizes:
+This PoC remains a single, self-contained `index.html` for portability and GitHub Pages compatibility. It uses:
 
 •
 HTML5: For structuring the content.
@@ -46,25 +46,14 @@ HTML5: For structuring the content.
 CSS3: For styling and responsive design, ensuring a consistent look and feel across devices.
 
 •
-JavaScript: For dynamic content loading, API integration (Open-Meteo), language switching, and interactive elements.
+JavaScript: For Open-Meteo weather context, sample-map rendering, filters, search and prototype interactions.
 
-This architecture allows the demo to be run directly in any web browser without requiring a local server setup, making it ideal for presentations and quick evaluations.
+There is no build step or package installation. The page can be previewed locally; current weather and NASA GIBS imagery require an internet connection.
 
 5. How to Run the Demo
 
-1.
-Download: Obtain the the-indian-observatory-demo.html file.
-
-2.
-Open: Simply double-click the file, or drag and drop it into any modern web browser (e.g., Chrome, Firefox, Edge).
-
-3.
-Explore: The website will load, automatically fetching live weather data. You can interact with the language toggle, filter alerts, and explore the various sections.
+Open `index.html` in a browser. GitHub Pages can continue to serve the repository root from the `main` branch. Weather values are retrieved when available; the map, alert scenarios, report examples, response tracker, shelters, offline mode and SOS are demonstrations.
 
 6. Disclaimer
 
-This project is a Proof of Concept developed for demonstration purposes only. The data displayed, while partially real-time (weather), is combined with simulated scenarios. It is not an official government service and should not be used for actual emergency response.
-
-
-
-lol
+This project is an independent concept demonstration and is not affiliated with or endorsed by the Government of India, IMD, NDMA, NDRF or ISRO. Scenario alerts, flood figures, reports, deployments, shelter details and chart values are fictional. Open-Meteo model conditions are not official forecasts or warnings. Do not rely on this site for emergency decisions.
