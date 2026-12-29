@@ -69,3 +69,5 @@ Serve the repository root with a local static web server or use GitHub Pages; th
 6. Disclaimer
 
 This project is an independent concept demonstration and is not affiliated with or endorsed by the Government of India, IMD, NDMA, NDRF, INCOIS or ISRO. Scenario alerts, flood figures, reports, deployments, shelter details and chart values are fictional. Open-Meteo model conditions are not official forecasts or warnings. Satellite imagery is shown as source material and is not interpreted as an alert. Advisory links lead to third-party agency sites; consult those sources directly. Do not rely on this site for emergency decisions.
+
+lol
